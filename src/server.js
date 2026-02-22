@@ -11,6 +11,8 @@ import passportRoutes from './routes/passport.js';
 import ivrRoutes from './routes/ivr.js';
 import contactRoutes from './routes/contact.js';
 import emergencyRoutes from './routes/emergency.js';
+import scannerRoutes from './routes/scanner.js';
+import warRoomRoutes from './routes/warRoom.js';
 
 import logger from './utils/logger.js';
 
@@ -71,6 +73,8 @@ app.use('/api/passport', passportRoutes);
 app.use('/api/ivr', ivrRoutes);
 app.use('/api/contact', contactRoutes);
 app.use('/api/emergency', emergencyRoutes);
+app.use('/api/scanner', scannerRoutes);
+app.use('/api/warroom', warRoomRoutes);
 
 // ─── 404 Fallback ───────────────────────────────────────────────────────────
 app.use((req, res) => {
